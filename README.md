@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Nagadarshan R C 👋
 
-<!--
-**nagadarshan08/nagadarshan08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | Java | React.js | JavaScript
 
-Here are some ideas to get you started:
+I'm a 2025 Electronics and Communication Engineering graduate passionate about building web applications and learning modern software technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.E. in Electronics and Communication Engineering
+- 💻 Java Full Stack Development training at JSpiders, Bengaluru
+- 🌱 Currently improving my skills in React.js, Java, Spring Boot and SQL
+- 🚀 Interested in Frontend Development and Full Stack Development
+- 🎯 Looking for entry-level Software Developer opportunities
+
+### 🛠️ Technical Skills
+
+- **Languages:** Java, JavaScript, SQL
+- **Frontend:** HTML5, CSS3, React.js, Vite
+- **Backend:** Spring Boot (Fundamentals)
+- **Database:** Oracle SQL
+- **Tools:** Git, GitHub, Postman, VS Code
+
+### 📌 Featured Projects
+
+- **Netflix Clone:** Movie browsing application using React.js and TMDB API.
+- **QuickShow:** Frontend movie ticket booking application using React.js.
+- **Crypto Tracking:** Cryptocurrency tracking application using React.js and APIs.
+- **Gold Price Prediction:** Data Science and Machine Learning internship project.
+
+### 🔗 Connect with Me
+
+- **GitHub:** [nagadarshan08](https://github.com/nagadarshan08)
+- **LinkedIn:** [Nagadarshan R C](https://www.linkedin.com/in/nagadarshanrc/)
